@@ -4,6 +4,8 @@ Investa is your personal desktop assistant for keeping a close eye on your inves
 
 Let's dive in!
 
+![Main Dashboard View](https://github.com/StockAlchemist/Investa/raw/main/docs/screenshots/Investa_screen_1.png)
+
 ## Part 1: Getting Set Up
 
 Before you can start crunching numbers, there are a couple of preliminary steps:
@@ -346,10 +348,11 @@ With Investa, your transaction data lives in the SQLite database. You have full 
 Before making changes, it's often helpful to review your existing data. The **"Transactions Log"** tab offers a comprehensive view:
 
 * It displays two main tables:
-  * **Stock/ETF Transactions Table:** Lists all transactions for your actual investment assets (shares, ETFs, etc.).
   * **$CASH Transactions Table:** Specifically lists all transactions related to the `$CASH` symbol (deposits, withdrawals, cash movements).
 * Both tables are sortable by clicking on their column headers, making it easy to find specific entries.
 * This tab provides a read-only view, perfect for reviewing data before or after making modifications.
+
+![Transaction Log](https://github.com/StockAlchemist/Investa/raw/main/docs/screenshots/Investa_screen_2.png)
 
 ### Adding, Editing, and Deleting Transactions
 
@@ -388,6 +391,8 @@ The **"Asset Allocation"** tab offers valuable pie charts that visually break do
   * Displays a pie chart categorizing your portfolio by asset classes such as "Stock", "ETF", "Cash", "Mutual Fund", "Currency", etc.
   * This classification is typically derived from the `quoteType` provided by Yahoo Finance for each symbol.
   * `$CASH` holdings are explicitly shown as "Cash".
+
+![Asset Allocation](https://github.com/StockAlchemist/Investa/raw/main/docs/screenshots/Investa_screen_3.png)
 
 * **Allocation by Sector:**
   * Shows a pie chart of your portfolio's distribution across various market sectors (e.g., "Technology", "Healthcare", "Financial Services", "Consumer Cyclical").
