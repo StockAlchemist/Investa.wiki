@@ -4,6 +4,13 @@ Investa is your personal desktop assistant for keeping a close eye on your inves
 
 Let's dive in!
 
+![Dashboard](https://raw.githubusercontent.com/StockAlchemist/Investa/main/docs/screenshots/screenshot_01.png)
+![Holdings](https://raw.githubusercontent.com/StockAlchemist/Investa/main/docs/screenshots/screenshot_02.png)
+![Transactions](https://raw.githubusercontent.com/StockAlchemist/Investa/main/docs/screenshots/screenshot_03.png)
+![Analysis](https://raw.githubusercontent.com/StockAlchemist/Investa/main/docs/screenshots/screenshot_04.png)
+![Performance](https://raw.githubusercontent.com/StockAlchemist/Investa/main/docs/screenshots/screenshot_05.png)
+![Mobile View](https://raw.githubusercontent.com/StockAlchemist/Investa/main/docs/screenshots/mobile_view.jpg)
+
 
 
 ## Part 1: Getting Set Up
