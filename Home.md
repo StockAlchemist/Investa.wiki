@@ -4,12 +4,40 @@ Investa is your personal desktop assistant for keeping a close eye on your inves
 
 Let's dive in!
 
-![Dashboard](https://raw.githubusercontent.com/StockAlchemist/Investa/main/docs/screenshots/screenshot_01.png)
-![Holdings](https://raw.githubusercontent.com/StockAlchemist/Investa/main/docs/screenshots/screenshot_02.png)
-![Transactions](https://raw.githubusercontent.com/StockAlchemist/Investa/main/docs/screenshots/screenshot_03.png)
-![Analysis](https://raw.githubusercontent.com/StockAlchemist/Investa/main/docs/screenshots/screenshot_04.png)
-![Performance](https://raw.githubusercontent.com/StockAlchemist/Investa/main/docs/screenshots/screenshot_05.png)
-![Mobile View](https://raw.githubusercontent.com/StockAlchemist/Investa/main/docs/screenshots/mobile_view.jpg)
+<div align="center">
+  <table>
+    <tr>
+      <td align="center">
+        <b>Dashboard Light Theme</b><br>
+        <img src="https://raw.githubusercontent.com/StockAlchemist/Investa/main/docs/screenshots/screenshot_01.png" width="400">
+      </td>
+      <td align="center">
+        <b>Holdings Dark Theme</b><br>
+        <img src="https://raw.githubusercontent.com/StockAlchemist/Investa/main/docs/screenshots/screenshot_02.png" width="400">
+      </td>
+    </tr>
+    <tr>
+      <td align="center">
+        <b>Allocation Light Theme</b><br>
+        <img src="https://raw.githubusercontent.com/StockAlchemist/Investa/main/docs/screenshots/screenshot_03.png" width="400">
+      </td>
+      <td align="center">
+        <b>Allocation Dark Theme</b><br>
+        <img src="https://raw.githubusercontent.com/StockAlchemist/Investa/main/docs/screenshots/screenshot_04.png" width="400">
+      </td>
+    </tr>
+    <tr>
+      <td align="center">
+        <b>Desktop App</b><br>
+        <img src="https://raw.githubusercontent.com/StockAlchemist/Investa/main/docs/screenshots/screenshot_05.png" width="400">
+      </td>
+      <td align="center">
+        <b>Mobile View</b><br>
+        <img src="https://raw.githubusercontent.com/StockAlchemist/Investa/main/docs/screenshots/mobile_view.jpg" height="400">
+      </td>
+    </tr>
+  </table>
+</div>
 
 
 
