@@ -868,6 +868,21 @@ For any stock in the screener or your watchlist, you can trigger an **AI Audit**
 
 The **AI Score** helps you quickly prioritize which opportunities to investigate further, acting as a second opinion on the quantitative data.
 
+## Part 19: Apple Native Apps (macOS, iOS, iPadOS)
+
+Investa includes a comprehensive native Apple client application built entirely in SwiftUI. This single codebase runs seamlessly across Mac, iPhone, and iPad, adapting its layout to the device (sidebar navigation on Mac/iPad, bottom tab bar on iPhone).
+
+The native app connects directly to your Investa backend API, offering real-time performance and deep OS integration.
+
+### Setting up the Native App
+
+1. **Start the Backend:** Ensure your Investa backend is running (e.g., `./start_investa.sh`). The backend serves the API on port `8000`.
+2. **Open the Project:** Navigate to the `macos_app` folder and open `Investa.xcodeproj` in Xcode 16 or later.
+3. **Configure API URL (If Remote):** If you are running the backend on a different machine (e.g., a home server or via Tailscale), open `Networking/APIConfig.swift` in Xcode and update `baseURL` to match your server's IP or Tailscale address (e.g., `http://your-server-ip:8000`). If running locally on a Mac, `http://localhost:8000` is the default and requires no changes.
+4. **Build and Run:** Select your target device (My Mac, iPhone Simulator, or a physical iPad/iPhone) from the top-left dropdown in Xcode and press `Cmd + R` to build and run the application.
+
+*Note: For deploying to a physical iPhone or iPad, you will need to add your free Apple ID to Xcode settings under the Accounts tab to sign the application for local development.*
+
 ---
 
 That's the grand tour of Investa! It's a powerful tool designed to give you deep insights into your investments. Take your time, ensure your data is accurate, and explore all the features to make the most of your portfolio analysis. Happy investing!
